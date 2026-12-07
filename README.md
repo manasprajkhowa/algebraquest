@@ -4,7 +4,7 @@ AlgebraQuest is a responsive, multilingual algebra-learning MVP built with HTML,
 
 ## Current learning experience
 - Eight progressive stages, from number foundations to introductory university topics
-- 24 lesson checks with question prompts, answer choices and explanations in English, Hindi and Assamese
+- 24 topic lessons with chapter-wise concept notes, key ideas, worked examples, question prompts and explanations in English, Hindi and Assamese
 - Six practice modes that draw questions from the lesson bank
 - XP rewards, lesson completion, daily goal, day streak and achievement badges
 - Answer-accuracy tracking
@@ -28,7 +28,7 @@ Clone or download this repository and open `index.html` in a modern browser.
 - Curriculum and translations should be reviewed by qualified educators and native-language reviewers before commercial or classroom use.
 
 ## Next development milestones
-1. Expand the question bank substantially and add multi-question lessons, worked examples and mastery checks.
+1. Expand the question bank substantially and add multi-question lessons, more worked examples and mastery checks.
 2. Add adaptive difficulty based on learner performance.
 3. Add graph plotting, equation-solving walkthroughs and accessibility refinements.
 4. Introduce secure accounts and cloud progress sync.
